@@ -1,5 +1,54 @@
 # Changelog
 
+## RedMica 4.2.1 - 2026-12-01
+
+### Accounts / authentication
+
+* Defect redmine-44787: Internal error when saving an email address with a long internationalized domain name
+
+### Code cleanup/refactoring
+
+* Defect redmine-44708: attachment_transaction_test.rb reopens AttachmentTest and disables transactional tests for all its tests
+* Defect redmine-44709: PDF files in tmp/test/pdf are not deleted before running tests
+* Defect redmine-44738: Random failures of IssuesControllerTest tests for sorting by spent time on MySQL
+* Defect redmine-44751: Restore Redmine::Configuration.with settings when the block raises
+* Defect redmine-44786: Random test failure in OauthProviderSystemTest#test_application_creation_and_authorization
+* Defect redmine-44808: Random test failure in OauthProviderSystemTest#test_application_creation_and_authorization after clicking "Create"
+* Defect redmine-44809: System tests fail with Chrome 158 because Capybara cannot reset sessions
+* Patch redmine-44712: Update GitHub Actions workflows to Ubuntu 26.04
+
+### Custom fields
+
+* Defect redmine-24821: Custom field URL pattern with "mailto:" is rejected as invalid
+
+### Gantt
+
+* Defect redmine-44758: Broken watchers column and misaligned progress line in the Gantt chart
+
+### Issues
+
+* Defect redmine-44768: "Private by default" tracker setting overrides an explicitly specified public flag and the private flag of copied issues
+
+### Performance
+
+* Defect redmine-44724: Issue search with searchable custom fields is slow on MariaDB when searching within a project
+* Patch redmine-44734: Use String#scrub to replace invalid UTF-8 byte sequences in Redmine::CodesetUtil.replace_invalid_utf8
+
+### REST API
+
+* Defect redmine-33744: REST API ignores null assigned_to_id when updating an issue
+
+### Rails support
+
+* Patch redmine-44711: Update Rails to 8.1.4.1
+
+### Text formatting
+
+* Defect redmine-44718: Links to headings containing quotes break after upgrading to Rails 8.1.4.1
+* Defect redmine-44791: Code block copy button overlapping a right-floating TOC
+* Defect redmine-44800: Memory leak when rendering code blocks
+* Defect redmine-44767: Mermaid diagrams in a hidden code block are rendered squashed
+
 ## RedMica 4.2.0 - 2026-11-04
 
 ### Accounts / authentication
@@ -221,20 +270,6 @@
 ### Wiki
 
 * Defect redmine-44623: Wiki include() macro adds faulty "Edit this section"-links
-
-## RedMica 4.1.9 - 2026-11-06
-
-### Code cleanup/refactoring
-
-* Patch redmine-44712: Update GitHub Actions workflows to Ubuntu 26.04
-
-### Rails support
-
-* Patch redmine-44711: Update Rails to 8.1.4.1
-
-### Text formatting
-
-* Defect redmine-44718: Links to headings containing quotes break after upgrading to Rails 8.1.4.1
 
 ## RedMica 4.1.8 - 2026-11-04
 
