@@ -4,7 +4,7 @@ module RedMica
   module VERSION
     MAJOR = 4
     MINOR = 1
-    TINY  = 9
+    TINY  = 10
 
     BRANCH = 'stable'
 
