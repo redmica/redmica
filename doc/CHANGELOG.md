@@ -1,5 +1,26 @@
 # Changelog
 
+## RedMica 4.2.2 - 2026-12-04
+
+### Code cleanup/refactoring
+
+* Defect redmine-44692: ApplicationHelperTest#test_wiki_textarea_stimulus_attributes tests are never run
+
+### Email receiving
+
+* Defect redmine-44765: Emails are lost when rdm-mailhandler.rb fails to contact Redmine because of an error such as a DNS failure or a timeout
+
+### Security
+
+* Defect redmine-44784: Authenticity token is written to server logs when opening the context menu
+* Patch redmine-44816: Filter the token parameter from logs
+
+### UI
+
+* Defect redmine-44812: Assignee avatar is shrunk to half its width in the related issues of the roadmap on mobile
+* Defect redmine-5908: Context menu submenus can extend beyond the window
+* Patch redmine-44810: Align activity entry elements to the top
+
 ## RedMica 4.2.1 - 2026-12-01
 
 ### Accounts / authentication
