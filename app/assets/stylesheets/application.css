@@ -1037,7 +1037,8 @@ fieldset#date-range p {margin-block: 2px; margin-inline: 0;}
 #update.comment-only fieldset {border: 0; padding: 0;}
 /* Keep the legends for screen readers, as the notes field has no other label */
 #update.comment-only fieldset > legend {position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;}
-#update.comment-only #issue_notes {block-size: 6em;}
+/* Grow with the content instead of scrolling once the text goes past the last line */
+#update.comment-only #issue_notes {field-sizing: content; min-block-size: 6em;}
 #update.comment-only #add_attachments {margin-block-start: 4px;}
 /* Only groups the attachment editing controls so that they can be hidden and disabled together */
 #issue-form [data-issue-update-form-section="existing-attachments"]:not([hidden]) {display: contents;}
