@@ -99,6 +99,10 @@
   svg: chart-bar
 - name: reorder
   svg: menu-order
+- name: arrows-maximize
+  svg: arrows-maximize
+- name: arrows-minimize
+  svg: arrows-minimize
 - name: arrows-move
   svg: arrows-move
 - name: close

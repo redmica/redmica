@@ -9227,6 +9227,17 @@ class IssuesControllerTest < Redmine::ControllerTest
     end
   end
 
+  def test_show_should_not_display_icons_to_switch_comment_only_form_when_only_notes_can_be_added
+    Role.find(1).remove_permission! :edit_issues, :edit_own_issues, :log_time
+    WorkflowTransition.delete_all
+    @request.session[:user_id] = 2
+    get(:show, :params => {:id => 1})
+    assert_response :success
+    assert_select '#update.comment-only textarea#issue_notes'
+    assert_select 'a.expand-issue-form', 0
+    assert_select 'a.collapse-issue-form', 0
+  end
+
   def test_show_should_hide_and_disable_attachment_editing_in_comment_only_form
     @request.session[:user_id] = 2
     get(:show, :params => {:id => 3})

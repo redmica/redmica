@@ -79,6 +79,26 @@
     <symbol viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" id="icon--arrow-right">
       <path d="M4 9h8v-3.586a1 1 0 0 1 1.707 -.707l6.586 6.586a1 1 0 0 1 0 1.414l-6.586 6.586a1 1 0 0 1 -1.707 -.707v-3.586h-8a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1"/>
     </symbol>
+    <symbol viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" id="icon--arrows-maximize">
+      <path d="M16 4l4 0l0 4"/>
+      <path d="M14 10l6 -6"/>
+      <path d="M8 20l-4 0l0 -4"/>
+      <path d="M4 20l6 -6"/>
+      <path d="M16 20l4 0l0 -4"/>
+      <path d="M14 14l6 6"/>
+      <path d="M8 4l-4 0l0 4"/>
+      <path d="M4 4l6 6"/>
+    </symbol>
+    <symbol viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" id="icon--arrows-minimize">
+      <path d="M5 9l4 0l0 -4"/>
+      <path d="M3 3l6 6"/>
+      <path d="M5 15l4 0l0 4"/>
+      <path d="M3 21l6 -6"/>
+      <path d="M19 9l-4 0l0 -4"/>
+      <path d="M15 9l6 -6"/>
+      <path d="M19 15l-4 0l0 4"/>
+      <path d="M15 15l6 6"/>
+    </symbol>
     <symbol viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" id="icon--arrows-move">
       <path d="M18 9l3 3l-3 3"/>
       <path d="M15 12h6"/>

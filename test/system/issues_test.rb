@@ -346,6 +346,19 @@ class IssuesSystemTest < ApplicationSystemTestCase
     assert_equal 'Draft note', find('#issue_notes').value
   end
 
+  test "expand and collapse the comment form with the icons at its corner" do
+    log_user('jsmith', 'jsmith')
+    visit '/issues/1'
+
+    find('#update .expand-issue-form').click
+    assert_no_selector '#update.comment-only'
+    assert_no_selector '#update .expand-issue-form'
+
+    find('#update .collapse-issue-form').click
+    assert_selector '#update.comment-only'
+    assert_no_selector '#update .collapse-issue-form'
+  end
+
   test "should not focus the comment field when the issue page is loaded" do
     log_user('jsmith', 'jsmith')
     visit '/issues/1'

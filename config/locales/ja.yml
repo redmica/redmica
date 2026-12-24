@@ -1534,3 +1534,5 @@ ja:
   text_setting_gravatar_enabled_fallback: 有効にするとRedmineでアバターを設定していないユーザーにはGravatarが使用されます。
   setting_favicon: カスタムファビコン
   text_setting_favicon_format: PNGまたはICO、最大 %{max_size}
+  label_edit_other_issue_fields: 他の項目も編集する
+  label_show_only_issue_notes: コメント欄のみに戻す

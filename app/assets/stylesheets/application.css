@@ -1043,6 +1043,11 @@ fieldset#date-range p {margin-block: 2px; margin-inline: 0;}
 /* Only groups the attachment editing controls so that they can be hidden and disabled together */
 #issue-form [data-issue-update-form-section="existing-attachments"]:not([hidden]) {display: contents;}
 
+/* Icons at the corner of the form to switch between the comment-only form and the full form */
+#update .box:has(> .expand-issue-form) {position: relative; padding-block-start: 18px;}
+#update :is(.expand-issue-form, .collapse-issue-form) {position: absolute; inset-block-start: 6px; inset-inline-end: 8px;}
+#update.comment-only .collapse-issue-form, #update:not(.comment-only) .expand-issue-form {display: none;}
+
 /* Set by edit.js.erb when the selected project, tracker or status does not allow adding notes */
 #issue-form.notes-not-addable :is(#add_notes, #add_attachments) {display: none;}
 /* The comment-only form submits the issue as saved, so keep these shown for the edited tracker or status */

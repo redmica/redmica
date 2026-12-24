@@ -807,6 +807,8 @@ en:
   label_used_by: Used by
   label_details: Details
   label_add_note: Add a note
+  label_edit_other_issue_fields: Edit other fields
+  label_show_only_issue_notes: Show only the comment field
   label_calendar: Calendar
   label_months_from: months from
   label_gantt: Gantt

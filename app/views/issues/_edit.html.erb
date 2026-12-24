@@ -5,6 +5,14 @@
     <%= error_messages_for 'issue', 'time_entry' %>
     <%= render :partial => 'conflict' if @conflict %>
     <div class="box">
+    <% if comment_only && (@issue.attributes_editable? || @issue.time_loggable?) %>
+      <%= link_to sprite_icon('arrows-maximize', l(:label_edit_other_issue_fields), icon_only: true), edit_issue_path(@issue),
+                  :class => 'icon-only expand-issue-form', :title => l(:label_edit_other_issue_fields),
+                  :data => {:action => 'click->issue-update-form#showEdit'} %>
+      <%= link_to sprite_icon('arrows-minimize', l(:label_show_only_issue_notes), icon_only: true), issue_path(@issue),
+                  :class => 'icon-only collapse-issue-form', :title => l(:label_show_only_issue_notes),
+                  :data => {:action => 'click->issue-update-form#showComment'} %>
+    <% end %>
     <% if @issue.attributes_editable? %>
         <fieldset class="tabular" data-issue-update-form-section="attributes"<%= hidden_in_comment_only %>><legend><%= l(:label_change_properties) %></legend>
         <div id="all_attributes">
